@@ -50,6 +50,13 @@ nav button.active{color:var(--blue);font-weight:700}
 .seg button.on{background:var(--blue);color:#fff;border-color:var(--blue)}
 .btn{border:0;background:var(--blue);color:#fff;border-radius:999px;padding:10px 20px;font-size:1em;cursor:pointer;font-family:inherit}
 .ver{color:var(--muted);font-size:.9em}
+.updatebtn{display:block;width:100%;border:0;background:var(--red);color:#fff;border-radius:999px;padding:16px;font-size:1.15em;font-weight:700;cursor:pointer;font-family:inherit;margin:16px 0 4px}
+.updatebtn:disabled{background:#c9c2b2;cursor:default}
+.levelbadge{border:1px solid #d8d0bc;background:#fff;border-radius:999px;padding:8px 16px;font-size:.95em;cursor:pointer;font-family:inherit;color:var(--ink)}
+.lvgrid{display:flex;flex-direction:column;gap:8px;width:100%}
+.lvbtn{display:flex;justify-content:space-between;align-items:center;border:1px solid #d8d0bc;background:#fff;border-radius:14px;padding:13px 16px;font-size:1em;cursor:pointer;font-family:inherit;text-align:left;color:var(--ink)}
+.lvbtn.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.lvbtn small{opacity:.75}
 </style>
 </head>
 <body>
@@ -58,17 +65,26 @@ nav button.active{color:var(--blue);font-weight:700}
   <button data-view="today" class="active"><span class="ic">●</span>今日</button>
   <button data-view="history"><span class="ic">時</span>歷史</button>
   <button data-view="favorites"><span class="ic">☆</span>收藏</button>
-  <button data-view="settings"><span class="ic">☰</span>設定</button>
+  <button data-view="settings"><span class="ic">⚙</span>設定</button>
 </nav>
 <script>
 "use strict";
 const START = new Date(2026, 11, 30); // 2026-12-30 = 第 0 天（第一個單字）
-let words = [], view = "today", viewIndex = null;
-const settings = JSON.parse(localStorage.getItem("dw-settings") || '{"accent":"en-US","font":"m"}');
-const favorites = new Set(JSON.parse(localStorage.getItem("dw-favorites") || "[]"));
+let words = [], view = "today", viewId = null;
+const LEVELS = {1:"第 1 級 入門",2:"第 2 級 基礎",3:"第 3 級 進階",4:"第 4 級 高階",5:"第 5 級 精通"};
+const LEVEL_DESC = {1:"國小・N5・A1",2:"國中・N4・A2",3:"高中・N3・B1",4:"N2・B2",5:"N1・C1"};
+const settings = Object.assign({accent:"en-US",font:"m",level:2},
+  JSON.parse(localStorage.getItem("dw-settings") || "{}"));
+if (!(settings.level >= 1 && settings.level <= 5)) settings.level = 2;
+let favorites = new Set(JSON.parse(localStorage.getItem("dw-favorites") || "[]"));
+const seen = JSON.parse(localStorage.getItem("dw-seen") || "{}"); // {level:[id,...]}
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
+function normalize(d){
+  d.forEach((w,i)=>{ if(!w.level) w.level = 2; if(!w.id) w.id = "L"+w.level+"-"+i; });
+  return d;
+}
 function validWords(d){
   return Array.isArray(d) && d.length > 0 && d.every(w =>
     w && typeof w.zh === "string" && w.ja && typeof w.ja.word === "string" &&
@@ -78,12 +94,12 @@ function validWords(d){
 }
 async function loadWords(){
   const cached = localStorage.getItem("dw-words");
-  if (cached) { try { const d = JSON.parse(cached); if (validWords(d)) words = d; } catch(e){} }
+  if (cached) { try { const d = JSON.parse(cached); if (validWords(d)) words = normalize(d); } catch(e){} }
   if (!words.length) {
     const r = await fetch("words.json");
     const d = await r.json();
     if (!validWords(d)) throw new Error("words.json 格式錯誤");
-    words = d;
+    words = normalize(d);
     localStorage.setItem("dw-words", JSON.stringify(d));
   }
   checkUpdate(); // 背景檢查，不擋畫面
@@ -99,7 +115,7 @@ async function checkUpdate(manual){
       if (!r2.ok) throw new Error("words fetch " + r2.status);
       const d = await r2.json();
       if (!validWords(d)) throw new Error("新單字庫格式錯誤，保留舊版");
-      words = d;
+      words = normalize(d);
       localStorage.setItem("dw-words", JSON.stringify(d));
       localStorage.setItem("dw-version", String(v.version));
       render();
@@ -117,29 +133,75 @@ function todayIndex(){
   const d = Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate()) - START) / 86400000);
   return d;
 }
+function pool(level){ return words.filter(w => w.level === level); }
+function seenIds(level){ return seen[level] || (seen[level] = []); }
+function markSeen(level, id){
+  const s = seenIds(level);
+  if (!s.includes(id)) { s.push(id); localStorage.setItem("dw-seen", JSON.stringify(seen)); }
+}
+function dateStr(){ const d=new Date(); return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate(); }
+function pickUnseen(level){
+  const s = new Set(seenIds(level));
+  return pool(level).find(w => !s.has(w.id)) || null;
+}
+function assignToday(forceNew){
+  const level = settings.level;
+  if (!forceNew) {
+    try {
+      const a = JSON.parse(localStorage.getItem("dw-today") || "null");
+      if (a && a.date === dateStr() && a.level === level) {
+        const w = words.find(x => x.id === a.id);
+        if (w) return w;
+      }
+    } catch(e){}
+  }
+  const w = pickUnseen(level);
+  if (!w) return null;
+  markSeen(level, w.id);
+  localStorage.setItem("dw-today", JSON.stringify({date:dateStr(), level, id:w.id}));
+  return w;
+}
 function rubyHTML(segments){
   return segments.map(([t, r]) => r ? "<ruby>" + esc(t) + "<rt>" + esc(r) + "</rt></ruby>" : esc(t)).join("");
 }
+let VOICES = [];
+function loadVoices(){
+  if (!("speechSynthesis" in window)) return;
+  const grab = () => { VOICES = speechSynthesis.getVoices(); };
+  grab();
+  speechSynthesis.addEventListener("voiceschanged", grab);
+}
+loadVoices();
+function pickVoice(lang){
+  const norm = v => (v.lang || "").replace("_","-");
+  const cands = VOICES.length ? VOICES : (("speechSynthesis" in window) ? speechSynthesis.getVoices() : []);
+  const match = cands.filter(v => norm(v) === lang);
+  const prefix = cands.filter(v => norm(v).startsWith(lang.slice(0,2)));
+  // 本機語音優先：飛航模式下需要連網的語音會沒聲音
+  return match.find(v => v.localService) || prefix.find(v => v.localService) ||
+         match[0] || prefix[0] || null;
+}
 function speak(text, lang){
   if (!("speechSynthesis" in window)) return;
-  speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = lang;
-  const v = speechSynthesis.getVoices().find(v => v.lang === lang) ||
-            speechSynthesis.getVoices().find(v => v.lang && v.lang.startsWith(lang.slice(0,2)));
-  if (v) u.voice = v;
+  const v = pickVoice(lang);
+  if (v) { u.voice = v; u.lang = (v.lang || lang).replace("_","-"); }
   u.rate = 0.92;
-  speechSynthesis.speak(u);
+  speechSynthesis.cancel();
+  // iOS: cancel 後立刻 speak 會被吃掉，延遲再播
+  setTimeout(() => { speechSynthesis.resume(); speechSynthesis.speak(u); }, 150);
 }
-function wordCard(w, idx){
-  const fav = favorites.has(idx);
+function wordCard(w, exhausted){
+  const fav = favorites.has(w.id);
   const d = new Date(); const wk = "日一二三四五六"[d.getDay()];
-  const exhausted = todayIndex() >= words.length && viewIndex === null;
   return `
   <div class="date">${d.getFullYear()}年${d.getMonth()+1}月${d.getDate()}日 星期${wk}</div>
-  <div class="toprow"><h1>${viewIndex===null ? "今日單字" : "單字回顧"}</h1>
+  <div class="toprow"><h1>${viewId===null ? "今日單字" : "單字回顧"}</h1>
+  <button class="levelbadge" id="lvbadge">${LEVELS[settings.level]} ⚙</button></div>
+  <div class="toprow"><span></span>
   <button class="star" id="fav" aria-label="收藏">${fav ? "★" : "☆"}</button></div>
-  ${exhausted ? '<div class="notice">單字庫已學完，先複習最後一個；新單字上線後開啟 App 會自動更新。</div>' : ""}
+  ${exhausted ? '<div class="notice">這個等級的單字都出現過了，單字庫待擴充；先複習這個，擴充後開啟 App 會自動更新，不會重複出舊字。</div>' : ""}
   <section class="card"><div class="label">中文意思</div>
     <div class="zhword">${esc(w.zh)}<span class="pos">${esc(w.pos||"")}</span></div></section>
   <section class="card ja"><div class="lang">日本語</div>
@@ -153,39 +215,66 @@ function wordCard(w, idx){
     <div class="ipa">${esc(w.en.ipa||"")}</div></div>
     <button class="speak" data-speak="en" aria-label="英文發音">🔊</button></div>
     <hr><div class="example" style="line-height:1.6">${esc(w.en_example.text)}</div>
-    <div class="translation">${esc(w.en_example.zh||"")}</div></section>`;
+    <div class="translation">${esc(w.en_example.zh||"")}</div></section>
+  ${viewId===null ? `<button class="updatebtn" id="newword" ${exhausted?"disabled":""}>更新本日單字（換一個新的）</button>` : ""}`;
 }
-function listHTML(indices, emptyText){
-  if (!indices.length) return '<div class="empty">' + emptyText + "</div>";
-  return indices.map(i => { const w = words[i];
-    return `<button class="listitem" data-idx="${i}"><span><b>${esc(w.zh)}</b>　${esc(w.ja.word)}・${esc(w.en.word)}</span><small>第 ${i+1} 天</small></button>`;
-  }).join("");
+function listHTML(ids, emptyText){
+  const items = ids.map(id => words.find(w => w.id === id)).filter(Boolean);
+  if (!items.length) return '<div class="empty">' + emptyText + "</div>";
+  return items.map(w =>
+    `<button class="listitem" data-id="${esc(w.id)}"><span><b>${esc(w.zh)}</b>　${esc(w.ja.word)}・${esc(w.en.word)}</span><small>${LEVELS[w.level]||""}</small></button>`
+  ).join("");
 }
 function render(){
   document.documentElement.style.setProperty("--scale", settings.font === "s" ? .92 : settings.font === "l" ? 1.12 : 1);
   document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b.dataset.view === view));
   const app = $("#app");
   if (!words.length) { app.innerHTML = '<div class="empty">單字庫載入中…</div>'; return; }
-  if (view === "today") {
-    const idx = viewIndex !== null ? viewIndex : Math.min(Math.max(todayIndex(), 0), words.length - 1);
-    app.innerHTML = wordCard(words[idx], idx);
+  if (view === "today" && viewId === null && pool(settings.level).length === 0) {
+    app.innerHTML = "<h1>今日單字</h1><div class='notice'>" + LEVELS[settings.level] +
+      "（" + LEVEL_DESC[settings.level] + "）單字庫還沒建立，待擴充。先用第 1 或第 2 級。</div>" +
+      "<button class='updatebtn' id='gosettings'>去設定選等級</button>";
+    $("#gosettings").onclick = () => { view = "settings"; render(); };
+  } else if (view === "today") {
+    let w, exhausted = false;
+    if (viewId !== null) { w = words.find(x => x.id === viewId); }
+    if (!w) {
+      w = assignToday(false);
+      if (!w) { // 此等級全部出現過：顯示最後一個，不重複出新字
+        exhausted = true;
+        const s = seenIds(settings.level);
+        w = words.find(x => x.id === s[s.length-1]) || pool(settings.level)[0] || words[0];
+      }
+    }
+    app.innerHTML = wordCard(w, exhausted && viewId === null);
     $("#fav").onclick = () => {
-      favorites.has(idx) ? favorites.delete(idx) : favorites.add(idx);
+      favorites.has(w.id) ? favorites.delete(w.id) : favorites.add(w.id);
       localStorage.setItem("dw-favorites", JSON.stringify([...favorites]));
       render();
     };
+    $("#lvbadge").onclick = () => { view = "settings"; render(); window.scrollTo(0,0); };
+    const nb = $("#newword");
+    if (nb) nb.onclick = () => {
+      const nw = assignToday(true);
+      if (!nw) alert("這個等級的單字都出現過了，單字庫待擴充。");
+      render(); window.scrollTo(0,0);
+    };
     app.querySelector('[data-speak="ja"]').onclick = () =>
-      speak(words[idx].ja.word + "。" + words[idx].ja_example.segments.map(s => s[0]).join(""), "ja-JP");
+      speak(w.ja.word + "。" + w.ja_example.segments.map(s => s[0]).join(""), "ja-JP");
     app.querySelector('[data-speak="en"]').onclick = () =>
-      speak(words[idx].en.word + ". " + words[idx].en_example.text, settings.accent);
+      speak(w.en.word + ". " + w.en_example.text, settings.accent);
   } else if (view === "history") {
-    const upTo = Math.min(Math.max(todayIndex(), 0), words.length - 1);
-    const idxs = Array.from({length: upTo + 1}, (_, i) => upTo - i);
-    app.innerHTML = "<h1>歷史</h1>" + listHTML(idxs, "還沒有歷史單字");
+    app.innerHTML = "<h1>歷史</h1><p class='ver'>" + LEVELS[settings.level] + " 已出現 " +
+      seenIds(settings.level).length + " 個（不重複）</p>" +
+      listHTML([...seenIds(settings.level)].reverse(), "還沒有歷史單字");
   } else if (view === "favorites") {
-    app.innerHTML = "<h1>收藏</h1>" + listHTML([...favorites].sort((a,b)=>a-b), "還沒有收藏，點今日單字右上角星星加入");
+    app.innerHTML = "<h1>收藏</h1>" + listHTML([...favorites], "還沒有收藏，點今日單字右上角星星加入");
   } else {
     app.innerHTML = `<h1>設定</h1><section class="card">
+      <div class="setrow" style="align-items:flex-start"><span>單字等級</span>
+        <span class="lvgrid">${[1,2,3,4,5].map(l =>
+          `<button class="lvbtn ${settings.level===l?"on":""}" data-level="${l}"><span>${LEVELS[l]}<br><small>${LEVEL_DESC[l]}</small></span><small>${pool(l).length} 個字</small></button>`).join("")}
+        </span></div>
       <div class="setrow"><span>英文發音</span><span class="seg">
         <button data-accent="en-US" class="${settings.accent==="en-US"?"on":""}">美式</button>
         <button data-accent="en-GB" class="${settings.accent==="en-GB"?"on":""}">英式</button></span></div>
@@ -196,18 +285,30 @@ function render(){
       <div class="setrow"><span>單字庫</span><span class="ver">版本 ${esc(localStorage.getItem("dw-version")||"內建")}・共 ${words.length} 個</span></div>
       <div class="setrow"><span>檢查更新</span><button class="btn" id="upd">立即檢查</button></div>
     </section>`;
+    app.querySelectorAll("[data-level]").forEach(b => b.onclick = () => {
+      settings.level = +b.dataset.level; saveSettings(); viewId = null; view = "today"; render(); window.scrollTo(0,0);
+    });
     app.querySelectorAll("[data-accent]").forEach(b => b.onclick = () => { settings.accent = b.dataset.accent; saveSettings(); render(); });
     app.querySelectorAll("[data-font]").forEach(b => b.onclick = () => { settings.font = b.dataset.font; saveSettings(); render(); });
     $("#upd").onclick = () => checkUpdate(true);
   }
-  app.querySelectorAll(".listitem").forEach(b => b.onclick = () => { viewIndex = +b.dataset.idx; view = "today"; render(); window.scrollTo(0,0); });
+  app.querySelectorAll(".listitem").forEach(b => b.onclick = () => { viewId = b.dataset.id; view = "today"; render(); window.scrollTo(0,0); });
 }
 function saveSettings(){ localStorage.setItem("dw-settings", JSON.stringify(settings)); }
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
-  view = b.dataset.view; if (view === "today") viewIndex = null; render(); window.scrollTo(0,0);
+  view = b.dataset.view; if (view === "today") viewId = null; render(); window.scrollTo(0,0);
 });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
-loadWords().then(render).catch(() => { $("#app").innerHTML = '<div class="empty">單字庫載入失敗，請連網後重新開啟。</div>'; });
+loadWords().then(() => {
+  // 舊版收藏存的是序號，換成 id（舊序號對應第2級前 60 個，順序未變）
+  let changed = false;
+  favorites = new Set([...favorites].map(f => {
+    if (typeof f === "number" && words[f]) { changed = true; return words[f].id; }
+    return f;
+  }));
+  if (changed) localStorage.setItem("dw-favorites", JSON.stringify([...favorites]));
+  render();
+}).catch(() => { $("#app").innerHTML = '<div class="empty">單字庫載入失敗，請連網後重新開啟。</div>'; });
 </script>
 </body>
 </html>

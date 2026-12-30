@@ -55,7 +55,9 @@
   "en_example": {
    "text": "I made a promise to meet her at the station tomorrow morning.",
    "zh": "我答應她明天早上在車站見面。"
-  }
+  },
+  "id": "L2-001",
+  "level": 2
  },
  {
   "zh": "準備",
@@ -93,7 +95,9 @@
   "en_example": {
    "text": "The preparation for the party took a long time.",
    "zh": "派對的準備花了很多時間。"
-  }
+  },
+  "id": "L2-002",
+  "level": 2
  },
  {
   "zh": "練習",
@@ -131,7 +135,9 @@
   "en_example": {
    "text": "Daily practice is important for learning a language.",
    "zh": "每日練習對學習語言很重要。"
-  }
+  },
+  "id": "L2-003",
+  "level": 2
  },
  {
   "zh": "旅行",
@@ -173,7 +179,9 @@
   "en_example": {
    "text": "I love to travel to new places.",
    "zh": "我喜歡旅行去新的地方。"
-  }
+  },
+  "id": "L2-004",
+  "level": 2
  },
  {
   "zh": "照片",
@@ -211,7 +219,9 @@
   "en_example": {
    "text": "She took a nice photo of the sunset.",
    "zh": "她拍了一張漂亮的日落照片。"
-  }
+  },
+  "id": "L2-005",
+  "level": 2
  },
  {
   "zh": "音樂",
@@ -249,7 +259,9 @@
   "en_example": {
    "text": "I listen to music every morning.",
    "zh": "我每天早上聽音樂。"
-  }
+  },
+  "id": "L2-006",
+  "level": 2
  },
  {
   "zh": "電影",
@@ -287,7 +299,9 @@
   "en_example": {
    "text": "We watched a funny movie last night.",
    "zh": "我們昨晚看了一部好笑的電影。"
-  }
+  },
+  "id": "L2-007",
+  "level": 2
  },
  {
   "zh": "料理",
@@ -329,7 +343,9 @@
   "en_example": {
    "text": "Cooking is my favorite hobby.",
    "zh": "做料理是我最喜歡的嗜好。"
-  }
+  },
+  "id": "L2-008",
+  "level": 2
  },
  {
   "zh": "購物",
@@ -363,7 +379,9 @@
   "en_example": {
    "text": "I went shopping for clothes yesterday.",
    "zh": "我昨天去購物買衣服。"
-  }
+  },
+  "id": "L2-009",
+  "level": 2
  },
  {
   "zh": "運動",
@@ -397,7 +415,9 @@
   "en_example": {
    "text": "Regular exercise keeps you healthy.",
    "zh": "定期運動讓你保持健康。"
-  }
+  },
+  "id": "L2-010",
+  "level": 2
  },
  {
   "zh": "健康",
@@ -439,7 +459,9 @@
   "en_example": {
    "text": "I take care of my health every day.",
    "zh": "我每天都注意健康。"
-  }
+  },
+  "id": "L2-011",
+  "level": 2
  },
  {
   "zh": "睡眠",
@@ -481,7 +503,9 @@
   "en_example": {
    "text": "I need enough sleep.",
    "zh": "我需要充足的睡眠。"
-  }
+  },
+  "id": "L2-012",
+  "level": 2
  },
  {
   "zh": "工作",
@@ -527,7 +551,9 @@
   "en_example": {
    "text": "Work starts at nine.",
    "zh": "工作從九點開始。"
-  }
+  },
+  "id": "L2-013",
+  "level": 2
  },
  {
   "zh": "學校",
@@ -569,7 +595,9 @@
   "en_example": {
    "text": "I walk to school.",
    "zh": "我步行去學校。"
-  }
+  },
+  "id": "L2-014",
+  "level": 2
  },
  {
   "zh": "朋友",
@@ -615,7 +643,9 @@
   "en_example": {
    "text": "I watched a movie with a friend.",
    "zh": "和朋友一起看了電影。"
-  }
+  },
+  "id": "L2-015",
+  "level": 2
  },
  {
   "zh": "家人",
@@ -661,7 +691,9 @@
   "en_example": {
    "text": "I went on a trip with my family.",
    "zh": "和家人一起去旅行了。"
-  }
+  },
+  "id": "L2-016",
+  "level": 2
  },
  {
   "zh": "房間",
@@ -703,7 +735,9 @@
   "en_example": {
    "text": "I cleaned the room.",
    "zh": "打掃了房間。"
-  }
+  },
+  "id": "L2-017",
+  "level": 2
  },
  {
   "zh": "車站",
@@ -749,7 +783,9 @@
   "en_example": {
    "text": "I wait for the train at the station.",
    "zh": "在車站等電車。"
-  }
+  },
+  "id": "L2-018",
+  "level": 2
  },
  {
   "zh": "機場",
@@ -795,7 +831,9 @@
   "en_example": {
    "text": "I go to the airport by taxi.",
    "zh": "坐計程車去機場。"
-  }
+  },
+  "id": "L2-019",
+  "level": 2
  },
  {
   "zh": "餐廳",
@@ -841,7 +879,9 @@
   "en_example": {
    "text": "I eat lunch at the restaurant.",
    "zh": "在餐廳吃午飯。"
-  }
+  },
+  "id": "L2-020",
+  "level": 2
  },
  {
   "zh": "醫院",
@@ -879,7 +919,9 @@
   "en_example": {
    "text": "I went to the hospital yesterday.",
    "zh": "我昨天去了醫院。"
-  }
+  },
+  "id": "L2-021",
+  "level": 2
  },
  {
   "zh": "藥",
@@ -917,7 +959,9 @@
   "en_example": {
    "text": "Take this medicine three times a day.",
    "zh": "一天吃三次這個藥。"
-  }
+  },
+  "id": "L2-022",
+  "level": 2
  },
  {
   "zh": "雨傘",
@@ -959,7 +1003,9 @@
   "en_example": {
    "text": "Don't forget your umbrella.",
    "zh": "別忘了帶你的雨傘。"
-  }
+  },
+  "id": "L2-023",
+  "level": 2
  },
  {
   "zh": "眼鏡",
@@ -1001,7 +1047,9 @@
   "en_example": {
    "text": "He wears glasses.",
    "zh": "他戴眼鏡。"
-  }
+  },
+  "id": "L2-024",
+  "level": 2
  },
  {
   "zh": "手機",
@@ -1043,7 +1091,9 @@
   "en_example": {
    "text": "She called me on her cell phone.",
    "zh": "她用手機打給我。"
-  }
+  },
+  "id": "L2-025",
+  "level": 2
  },
  {
   "zh": "電腦",
@@ -1081,7 +1131,9 @@
   "en_example": {
    "text": "I bought a new computer.",
    "zh": "我買了一台新電腦。"
-  }
+  },
+  "id": "L2-026",
+  "level": 2
  },
  {
   "zh": "錢包",
@@ -1119,7 +1171,9 @@
   "en_example": {
    "text": "He lost his wallet.",
    "zh": "他弄丟了錢包。"
-  }
+  },
+  "id": "L2-027",
+  "level": 2
  },
  {
   "zh": "鑰匙",
@@ -1161,7 +1215,9 @@
   "en_example": {
    "text": "Where is the key?",
    "zh": "鑰匙在哪裡？"
-  }
+  },
+  "id": "L2-028",
+  "level": 2
  },
  {
   "zh": "地圖",
@@ -1199,7 +1255,9 @@
   "en_example": {
    "text": "Look at the map.",
    "zh": "看地圖。"
-  }
+  },
+  "id": "L2-029",
+  "level": 2
  },
  {
   "zh": "禮物",
@@ -1237,7 +1295,9 @@
   "en_example": {
    "text": "She gave me a gift.",
    "zh": "她送給我一份禮物。"
-  }
+  },
+  "id": "L2-030",
+  "level": 2
  },
  {
   "zh": "生日",
@@ -1283,7 +1343,9 @@
   "en_example": {
    "text": "Today is my birthday.",
    "zh": "今天是我的生日。"
-  }
+  },
+  "id": "L2-031",
+  "level": 2
  },
  {
   "zh": "假期",
@@ -1325,7 +1387,9 @@
   "en_example": {
    "text": "I have a holiday next week.",
    "zh": "我下週放假。"
-  }
+  },
+  "id": "L2-032",
+  "level": 2
  },
  {
   "zh": "早餐",
@@ -1363,7 +1427,9 @@
   "en_example": {
    "text": "I eat breakfast.",
    "zh": "我吃早餐。"
-  }
+  },
+  "id": "L2-033",
+  "level": 2
  },
  {
   "zh": "晚餐",
@@ -1401,7 +1467,9 @@
   "en_example": {
    "text": "Dinner is delicious.",
    "zh": "晚餐很好吃。"
-  }
+  },
+  "id": "L2-034",
+  "level": 2
  },
  {
   "zh": "咖啡",
@@ -1439,7 +1507,9 @@
   "en_example": {
    "text": "I drink coffee.",
    "zh": "我喝咖啡。"
-  }
+  },
+  "id": "L2-035",
+  "level": 2
  },
  {
   "zh": "茶",
@@ -1477,7 +1547,9 @@
   "en_example": {
    "text": "I'd like some tea.",
    "zh": "我想要一些茶。"
-  }
+  },
+  "id": "L2-036",
+  "level": 2
  },
  {
   "zh": "水果",
@@ -1515,7 +1587,9 @@
   "en_example": {
    "text": "I bought fruit.",
    "zh": "我買了水果。"
-  }
+  },
+  "id": "L2-037",
+  "level": 2
  },
  {
   "zh": "蔬菜",
@@ -1553,7 +1627,9 @@
   "en_example": {
    "text": "I eat vegetables.",
    "zh": "我吃蔬菜。"
-  }
+  },
+  "id": "L2-038",
+  "level": 2
  },
  {
   "zh": "衣服",
@@ -1595,7 +1671,9 @@
   "en_example": {
    "text": "I bought new clothes.",
    "zh": "我買了新衣服。"
-  }
+  },
+  "id": "L2-039",
+  "level": 2
  },
  {
   "zh": "鞋子",
@@ -1633,7 +1711,9 @@
   "en_example": {
    "text": "I put on shoes.",
    "zh": "我穿鞋子。"
-  }
+  },
+  "id": "L2-040",
+  "level": 2
  },
  {
   "zh": "忙碌",
@@ -1675,7 +1755,9 @@
   "en_example": {
    "text": "She is busy today.",
    "zh": "她今天很忙。"
-  }
+  },
+  "id": "L2-041",
+  "level": 2
  },
  {
   "zh": "方便",
@@ -1721,7 +1803,9 @@
   "en_example": {
    "text": "This store is convenient.",
    "zh": "這家店很方便。"
-  }
+  },
+  "id": "L2-042",
+  "level": 2
  },
  {
   "zh": "安全",
@@ -1763,7 +1847,9 @@
   "en_example": {
    "text": "This place is safe.",
    "zh": "這裡很安全。"
-  }
+  },
+  "id": "L2-043",
+  "level": 2
  },
  {
   "zh": "簡單",
@@ -1809,7 +1895,9 @@
   "en_example": {
    "text": "This problem is simple.",
    "zh": "這個問題很簡單。"
-  }
+  },
+  "id": "L2-044",
+  "level": 2
  },
  {
   "zh": "困難",
@@ -1855,7 +1943,9 @@
   "en_example": {
    "text": "This book is difficult.",
    "zh": "這本書很困難。"
-  }
+  },
+  "id": "L2-045",
+  "level": 2
  },
  {
   "zh": "有名",
@@ -1905,7 +1995,9 @@
   "en_example": {
    "text": "He is a famous singer.",
    "zh": "他是著名歌手。"
-  }
+  },
+  "id": "L2-046",
+  "level": 2
  },
  {
   "zh": "安靜",
@@ -1947,7 +2039,9 @@
   "en_example": {
    "text": "The room is quiet.",
    "zh": "房間很安靜。"
-  }
+  },
+  "id": "L2-047",
+  "level": 2
  },
  {
   "zh": "熱鬧",
@@ -1989,7 +2083,9 @@
   "en_example": {
    "text": "The festival is lively.",
    "zh": "祭典很熱鬧。"
-  }
+  },
+  "id": "L2-048",
+  "level": 2
  },
  {
   "zh": "新鮮",
@@ -2035,7 +2131,9 @@
   "en_example": {
    "text": "This fish is fresh.",
    "zh": "這條魚很新鮮。"
-  }
+  },
+  "id": "L2-049",
+  "level": 2
  },
  {
   "zh": "重要",
@@ -2085,7 +2183,9 @@
   "en_example": {
    "text": "This is an important issue.",
    "zh": "這是個重要問題。"
-  }
+  },
+  "id": "L2-050",
+  "level": 2
  },
  {
   "zh": "決定",
@@ -2127,7 +2227,9 @@
   "en_example": {
    "text": "I need to decide my plan for the summer.",
    "zh": "我需要決定我的暑期計畫。"
-  }
+  },
+  "id": "L2-051",
+  "level": 2
  },
  {
   "zh": "開始",
@@ -2177,7 +2279,9 @@
   "en_example": {
    "text": "The meeting will start at nine o'clock.",
    "zh": "會議將九點開始。"
-  }
+  },
+  "id": "L2-052",
+  "level": 2
  },
  {
   "zh": "結束",
@@ -2223,7 +2327,9 @@
   "en_example": {
    "text": "Please end the conversation politely.",
    "zh": "請禮貌地結束對話。"
-  }
+  },
+  "id": "L2-053",
+  "level": 2
  },
  {
   "zh": "記得",
@@ -2265,7 +2371,9 @@
   "en_example": {
    "text": "I can't remember his name.",
    "zh": "我想不起他的名字。"
-  }
+  },
+  "id": "L2-054",
+  "level": 2
  },
  {
   "zh": "忘記",
@@ -2307,7 +2415,9 @@
   "en_example": {
    "text": "Don't forget to buy milk.",
    "zh": "別忘記買牛奶。"
-  }
+  },
+  "id": "L2-055",
+  "level": 2
  },
  {
   "zh": "學習",
@@ -2349,7 +2459,9 @@
   "en_example": {
    "text": "We learn new things every day.",
    "zh": "我們每天學習新事物。"
-  }
+  },
+  "id": "L2-056",
+  "level": 2
  },
  {
   "zh": "幫助",
@@ -2387,7 +2499,9 @@
   "en_example": {
    "text": "Can you help me carry this box?",
    "zh": "你能幫我搬這個箱子嗎？"
-  }
+  },
+  "id": "L2-057",
+  "level": 2
  },
  {
   "zh": "選擇",
@@ -2429,7 +2543,9 @@
   "en_example": {
    "text": "You can choose any color.",
    "zh": "你可以選擇任何顏色。"
-  }
+  },
+  "id": "L2-058",
+  "level": 2
  },
  {
   "zh": "改變",
@@ -2467,7 +2583,9 @@
   "en_example": {
    "text": "I want to change my hairstyle.",
    "zh": "我想改變我的髮型。"
-  }
+  },
+  "id": "L2-059",
+  "level": 2
  },
  {
   "zh": "繼續",
@@ -2505,6 +2623,1240 @@
   "en_example": {
    "text": "Please continue working on your homework.",
    "zh": "請繼續做功課。"
-  }
+  },
+  "id": "L2-060",
+  "level": 2
+ },
+ {
+  "zh": "貓",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "猫",
+   "kana": "ねこ",
+   "romaji": "neko"
+  },
+  "en": {
+   "word": "cat",
+   "ipa": "/kæt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "猫",
+     "ねこ"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "好き",
+     "すき"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "我喜歡貓。"
+  },
+  "en_example": {
+   "text": "I like cats.",
+   "zh": "我喜歡貓。"
+  },
+  "id": "L1-001"
+ },
+ {
+  "zh": "狗",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "犬",
+   "kana": "いぬ",
+   "romaji": "inu"
+  },
+  "en": {
+   "word": "dog",
+   "ipa": "/dɔːɡ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "犬",
+     "いぬ"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "います。",
+     null
+    ]
+   ],
+   "zh": "有一隻狗。"
+  },
+  "en_example": {
+   "text": "I see a dog.",
+   "zh": "我看到一隻狗。"
+  },
+  "id": "L1-002"
+ },
+ {
+  "zh": "蘋果",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "りんご",
+   "kana": "りんご",
+   "romaji": "ringo"
+  },
+  "en": {
+   "word": "apple",
+   "ipa": "/ˈæpəl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "りんごを",
+     null
+    ],
+    [
+     "食べます",
+     "たべます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我吃蘋果。"
+  },
+  "en_example": {
+   "text": "I eat an apple.",
+   "zh": "我吃一顆蘋果。"
+  },
+  "id": "L1-003"
+ },
+ {
+  "zh": "飯",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "ご飯",
+   "kana": "ごはん",
+   "romaji": "gohan"
+  },
+  "en": {
+   "word": "rice",
+   "ipa": "/raɪs/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "ご飯",
+     "ごはん"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "食べます",
+     "たべます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我吃飯。"
+  },
+  "en_example": {
+   "text": "I eat rice.",
+   "zh": "我吃飯。"
+  },
+  "id": "L1-004"
+ },
+ {
+  "zh": "水",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "水",
+   "kana": "みず",
+   "romaji": "mizu"
+  },
+  "en": {
+   "word": "water",
+   "ipa": "/ˈwɔːtər/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "水",
+     "みず"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "飲みます",
+     "のみます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我喝水。"
+  },
+  "en_example": {
+   "text": "I drink water.",
+   "zh": "我喝水。"
+  },
+  "id": "L1-005"
+ },
+ {
+  "zh": "爸爸",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "父",
+   "kana": "ちち",
+   "romaji": "chichi"
+  },
+  "en": {
+   "word": "father",
+   "ipa": "/ˈfɑːðər/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "父",
+     "ちち"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "優しい",
+     "やさしい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "爸爸很溫柔。"
+  },
+  "en_example": {
+   "text": "My father is kind.",
+   "zh": "我爸爸很親切。"
+  },
+  "id": "L1-006"
+ },
+ {
+  "zh": "媽媽",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "母",
+   "kana": "はは",
+   "romaji": "haha"
+  },
+  "en": {
+   "word": "mother",
+   "ipa": "/ˈmʌðər/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "母",
+     "はは"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "元気",
+     "げんき"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "媽媽很有精神。"
+  },
+  "en_example": {
+   "text": "My mother is well.",
+   "zh": "我媽媽身體很好。"
+  },
+  "id": "L1-007"
+ },
+ {
+  "zh": "學校",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "学校",
+   "kana": "がっこう",
+   "romaji": "gakkou"
+  },
+  "en": {
+   "word": "school",
+   "ipa": "/skuːl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "学校",
+     "がっこう"
+    ],
+    [
+     "へ",
+     null
+    ],
+    [
+     "行きます",
+     "いきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我去學校。"
+  },
+  "en_example": {
+   "text": "I go to school.",
+   "zh": "我去學校。"
+  },
+  "id": "L1-008"
+ },
+ {
+  "zh": "老師",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "先生",
+   "kana": "せんせい",
+   "romaji": "sensei"
+  },
+  "en": {
+   "word": "teacher",
+   "ipa": "/ˈtiːtʃər/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "先生",
+     "せんせい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "他是老師。"
+  },
+  "en_example": {
+   "text": "He is a teacher.",
+   "zh": "他是老師。"
+  },
+  "id": "L1-009"
+ },
+ {
+  "zh": "紅色",
+  "pos": "形容詞",
+  "level": 1,
+  "ja": {
+   "word": "赤い",
+   "kana": "あかい",
+   "romaji": "akai"
+  },
+  "en": {
+   "word": "red",
+   "ipa": "/red/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "りんごは",
+     null
+    ],
+    [
+     "赤い",
+     "あかい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "蘋果是紅色的。"
+  },
+  "en_example": {
+   "text": "The apple is red.",
+   "zh": "蘋果是紅色的。"
+  },
+  "id": "L1-010"
+ },
+ {
+  "zh": "藍色",
+  "pos": "形容詞",
+  "level": 1,
+  "ja": {
+   "word": "青い",
+   "kana": "あおい",
+   "romaji": "aoi"
+  },
+  "en": {
+   "word": "blue",
+   "ipa": "/bluː/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "空",
+     "そら"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "青い",
+     "あおい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "天空是藍色的。"
+  },
+  "en_example": {
+   "text": "The sky is blue.",
+   "zh": "天空是藍色的。"
+  },
+  "id": "L1-011"
+ },
+ {
+  "zh": "頭",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "頭",
+   "kana": "あたま",
+   "romaji": "atama"
+  },
+  "en": {
+   "word": "head",
+   "ipa": "/hed/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "頭",
+     "あたま"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "洗います",
+     "あらいます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我洗頭。"
+  },
+  "en_example": {
+   "text": "I wash my head.",
+   "zh": "我洗頭。"
+  },
+  "id": "L1-012"
+ },
+ {
+  "zh": "眼睛",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "目",
+   "kana": "め",
+   "romaji": "me"
+  },
+  "en": {
+   "word": "eye",
+   "ipa": "/aɪ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "目",
+     "め"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "大きい",
+     "おおきい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "眼睛很大。"
+  },
+  "en_example": {
+   "text": "Her eyes are big.",
+   "zh": "她的眼睛很大。"
+  },
+  "id": "L1-013"
+ },
+ {
+  "zh": "手",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "手",
+   "kana": "て",
+   "romaji": "te"
+  },
+  "en": {
+   "word": "hand",
+   "ipa": "/hænd/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "手",
+     "て"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "洗います",
+     "あらいます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我洗手。"
+  },
+  "en_example": {
+   "text": "I wash my hands.",
+   "zh": "我洗手。"
+  },
+  "id": "L1-014"
+ },
+ {
+  "zh": "吃",
+  "pos": "動詞",
+  "level": 1,
+  "ja": {
+   "word": "食べる",
+   "kana": "たべる",
+   "romaji": "taberu"
+  },
+  "en": {
+   "word": "eat",
+   "ipa": "/iːt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "パンを",
+     null
+    ],
+    [
+     "食べます",
+     "たべます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我吃麵包。"
+  },
+  "en_example": {
+   "text": "I eat bread.",
+   "zh": "我吃麵包。"
+  },
+  "id": "L1-015"
+ },
+ {
+  "zh": "喝",
+  "pos": "動詞",
+  "level": 1,
+  "ja": {
+   "word": "飲む",
+   "kana": "のむ",
+   "romaji": "nomu"
+  },
+  "en": {
+   "word": "drink",
+   "ipa": "/drɪŋk/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "牛乳",
+     "ぎゅうにゅう"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "飲みます",
+     "のみます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我喝牛奶。"
+  },
+  "en_example": {
+   "text": "I drink milk.",
+   "zh": "我喝牛奶。"
+  },
+  "id": "L1-016"
+ },
+ {
+  "zh": "去",
+  "pos": "動詞",
+  "level": 1,
+  "ja": {
+   "word": "行く",
+   "kana": "いく",
+   "romaji": "iku"
+  },
+  "en": {
+   "word": "go",
+   "ipa": "/ɡoʊ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "家",
+     "いえ"
+    ],
+    [
+     "へ",
+     null
+    ],
+    [
+     "行きます",
+     "いきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我回家。"
+  },
+  "en_example": {
+   "text": "I go home.",
+   "zh": "我回家。"
+  },
+  "id": "L1-017"
+ },
+ {
+  "zh": "來",
+  "pos": "動詞",
+  "level": 1,
+  "ja": {
+   "word": "来る",
+   "kana": "くる",
+   "romaji": "kuru"
+  },
+  "en": {
+   "word": "come",
+   "ipa": "/kʌm/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "ここへ",
+     null
+    ],
+    [
+     "来て",
+     "きて"
+    ],
+    [
+     "ください。",
+     null
+    ]
+   ],
+   "zh": "請來這裡。"
+  },
+  "en_example": {
+   "text": "Please come here.",
+   "zh": "請來這裡。"
+  },
+  "id": "L1-018"
+ },
+ {
+  "zh": "房子",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "家",
+   "kana": "いえ",
+   "romaji": "ie"
+  },
+  "en": {
+   "word": "house",
+   "ipa": "/haʊs/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "家",
+     "いえ"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "大きい",
+     "おおきい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "房子很大。"
+  },
+  "en_example": {
+   "text": "My house is big.",
+   "zh": "我家很大。"
+  },
+  "id": "L1-019"
+ },
+ {
+  "zh": "門",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "ドア",
+   "kana": "ドア",
+   "romaji": "doa"
+  },
+  "en": {
+   "word": "door",
+   "ipa": "/dɔːr/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "ドアを",
+     null
+    ],
+    [
+     "開けます",
+     "あけます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我開門。"
+  },
+  "en_example": {
+   "text": "I open the door.",
+   "zh": "我開門。"
+  },
+  "id": "L1-020"
+ },
+ {
+  "zh": "椅子",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "椅子",
+   "kana": "いす",
+   "romaji": "isu"
+  },
+  "en": {
+   "word": "chair",
+   "ipa": "/tʃer/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "椅子",
+     "いす"
+    ],
+    [
+     "に",
+     null
+    ],
+    [
+     "座ります",
+     "すわります"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我坐在椅子上。"
+  },
+  "en_example": {
+   "text": "I sit on the chair.",
+   "zh": "我坐在椅子上。"
+  },
+  "id": "L1-021"
+ },
+ {
+  "zh": "球",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "ボール",
+   "kana": "ボール",
+   "romaji": "booru"
+  },
+  "en": {
+   "word": "ball",
+   "ipa": "/bɔːl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "ボールを",
+     null
+    ],
+    [
+     "蹴ります",
+     "けります"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我踢球。"
+  },
+  "en_example": {
+   "text": "I kick the ball.",
+   "zh": "我踢球。"
+  },
+  "id": "L1-022"
+ },
+ {
+  "zh": "書",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "本",
+   "kana": "ほん",
+   "romaji": "hon"
+  },
+  "en": {
+   "word": "book",
+   "ipa": "/bʊk/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "本",
+     "ほん"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "読みます",
+     "よみます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我看書。"
+  },
+  "en_example": {
+   "text": "I read a book.",
+   "zh": "我看一本書。"
+  },
+  "id": "L1-023"
+ },
+ {
+  "zh": "筆",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "ペン",
+   "kana": "ペン",
+   "romaji": "pen"
+  },
+  "en": {
+   "word": "pen",
+   "ipa": "/pen/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "ペンで",
+     null
+    ],
+    [
+     "書きます",
+     "かきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我用筆寫字。"
+  },
+  "en_example": {
+   "text": "I write with a pen.",
+   "zh": "我用筆寫字。"
+  },
+  "id": "L1-024"
+ },
+ {
+  "zh": "朋友",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "友達",
+   "kana": "ともだち",
+   "romaji": "tomodachi"
+  },
+  "en": {
+   "word": "friend",
+   "ipa": "/frend/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "友達",
+     "ともだち"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "います。",
+     null
+    ]
+   ],
+   "zh": "我有朋友。"
+  },
+  "en_example": {
+   "text": "He is my friend.",
+   "zh": "他是我的朋友。"
+  },
+  "id": "L1-025"
+ },
+ {
+  "zh": "太陽",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "太陽",
+   "kana": "たいよう",
+   "romaji": "taiyou"
+  },
+  "en": {
+   "word": "sun",
+   "ipa": "/sʌn/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "太陽",
+     "たいよう"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "明るい",
+     "あかるい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "太陽很亮。"
+  },
+  "en_example": {
+   "text": "The sun is bright.",
+   "zh": "太陽很亮。"
+  },
+  "id": "L1-026"
+ },
+ {
+  "zh": "月亮",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "月",
+   "kana": "つき",
+   "romaji": "tsuki"
+  },
+  "en": {
+   "word": "moon",
+   "ipa": "/muːn/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "月",
+     "つき"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "出ました",
+     "でました"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "月亮出來了。"
+  },
+  "en_example": {
+   "text": "Look at the moon.",
+   "zh": "看月亮。"
+  },
+  "id": "L1-027"
+ },
+ {
+  "zh": "唱歌",
+  "pos": "動詞",
+  "level": 1,
+  "ja": {
+   "word": "歌う",
+   "kana": "うたう",
+   "romaji": "utau"
+  },
+  "en": {
+   "word": "sing",
+   "ipa": "/sɪŋ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "歌",
+     "うた"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "歌います",
+     "うたいます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我唱歌。"
+  },
+  "en_example": {
+   "text": "I like to sing.",
+   "zh": "我喜歡唱歌。"
+  },
+  "id": "L1-028"
+ },
+ {
+  "zh": "跳舞",
+  "pos": "動詞",
+  "level": 1,
+  "ja": {
+   "word": "踊る",
+   "kana": "おどる",
+   "romaji": "odoru"
+  },
+  "en": {
+   "word": "dance",
+   "ipa": "/dæns/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "一緒に",
+     "いっしょに"
+    ],
+    [
+     "踊ります",
+     "おどります"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我們一起跳舞。"
+  },
+  "en_example": {
+   "text": "Let's dance.",
+   "zh": "我們跳舞吧。"
+  },
+  "id": "L1-029"
+ },
+ {
+  "zh": "魚",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "魚",
+   "kana": "さかな",
+   "romaji": "sakana"
+  },
+  "en": {
+   "word": "fish",
+   "ipa": "/fɪʃ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "魚",
+     "さかな"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "食べます",
+     "たべます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我吃魚。"
+  },
+  "en_example": {
+   "text": "I eat fish.",
+   "zh": "我吃魚。"
+  },
+  "id": "L1-030"
+ },
+ {
+  "zh": "牛奶",
+  "pos": "名詞",
+  "level": 1,
+  "ja": {
+   "word": "牛乳",
+   "kana": "ぎゅうにゅう",
+   "romaji": "gyuunyuu"
+  },
+  "en": {
+   "word": "milk",
+   "ipa": "/mɪlk/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "牛乳",
+     "ぎゅうにゅう"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "飲みます",
+     "のみます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我喝牛奶。"
+  },
+  "en_example": {
+   "text": "I drink milk.",
+   "zh": "我喝牛奶。"
+  },
+  "id": "L1-031"
+ },
+ {
+  "zh": "大的",
+  "pos": "形容詞",
+  "level": 1,
+  "ja": {
+   "word": "大きい",
+   "kana": "おおきい",
+   "romaji": "ookii"
+  },
+  "en": {
+   "word": "big",
+   "ipa": "/bɪɡ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "犬",
+     "いぬ"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "大きい",
+     "おおきい"
+    ],
+    [
+     "です。",
+     null
+    ]
+   ],
+   "zh": "狗很大隻。"
+  },
+  "en_example": {
+   "text": "The dog is big.",
+   "zh": "這隻狗很大。"
+  },
+  "id": "L1-032"
  }
 ]

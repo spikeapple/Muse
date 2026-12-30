@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "daily-word-v1";
+const CACHE = "daily-word-v2";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "words.json"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
