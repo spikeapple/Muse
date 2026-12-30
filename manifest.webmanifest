@@ -1,0 +1,1 @@
+{"background_color": "#f6f1e7", "description": "每天一個中文對照的日文與英文單字，附例句與發音", "display": "standalone", "icons": [{"purpose": "any", "sizes": "any", "src": "icon.svg", "type": "image/svg+xml"}], "lang": "zh-TW", "name": "每日單字", "scope": ".", "short_name": "每日單字", "start_url": ".", "theme_color": "#f6f1e7"}

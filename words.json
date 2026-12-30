@@ -1,0 +1,2510 @@
+[
+ {
+  "zh": "約定",
+  "pos": "名詞",
+  "ja": {
+   "word": "約束",
+   "kana": "やくそく",
+   "romaji": "yakusoku"
+  },
+  "en": {
+   "word": "promise",
+   "ipa": "/ˈprɑːmɪs/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "明日",
+     "あした"
+    ],
+    [
+     "の",
+     null
+    ],
+    [
+     "朝",
+     "あさ"
+    ],
+    [
+     "、",
+     null
+    ],
+    [
+     "駅",
+     "えき"
+    ],
+    [
+     "で",
+     null
+    ],
+    [
+     "会う",
+     "あう"
+    ],
+    [
+     "約束",
+     "やくそく"
+    ],
+    [
+     "をしました。",
+     null
+    ]
+   ],
+   "zh": "我們約好明天早上在車站見面。"
+  },
+  "en_example": {
+   "text": "I made a promise to meet her at the station tomorrow morning.",
+   "zh": "我答應她明天早上在車站見面。"
+  }
+ },
+ {
+  "zh": "準備",
+  "pos": "名詞",
+  "ja": {
+   "word": "準備",
+   "kana": "じゅんび",
+   "romaji": "junbi"
+  },
+  "en": {
+   "word": "preparation",
+   "ipa": "/ˌprepəˈreɪʃən/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "準備",
+     "じゅんび"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "できた",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "準備好了。"
+  },
+  "en_example": {
+   "text": "The preparation for the party took a long time.",
+   "zh": "派對的準備花了很多時間。"
+  }
+ },
+ {
+  "zh": "練習",
+  "pos": "名詞",
+  "ja": {
+   "word": "練習",
+   "kana": "れんしゅう",
+   "romaji": "renshuu"
+  },
+  "en": {
+   "word": "practice",
+   "ipa": "/ˈpræktɪs/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "毎日",
+     "まいにち"
+    ],
+    [
+     "練習",
+     "れんしゅう"
+    ],
+    [
+     "する",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "每天練習。"
+  },
+  "en_example": {
+   "text": "Daily practice is important for learning a language.",
+   "zh": "每日練習對學習語言很重要。"
+  }
+ },
+ {
+  "zh": "旅行",
+  "pos": "名詞",
+  "ja": {
+   "word": "旅行",
+   "kana": "りょこう",
+   "romaji": "ryokou"
+  },
+  "en": {
+   "word": "travel",
+   "ipa": "/ˈtrævəl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "旅行",
+     "りょこう"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "好き",
+     "すき"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "喜歡旅行。"
+  },
+  "en_example": {
+   "text": "I love to travel to new places.",
+   "zh": "我喜歡旅行去新的地方。"
+  }
+ },
+ {
+  "zh": "照片",
+  "pos": "名詞",
+  "ja": {
+   "word": "写真",
+   "kana": "しゃしん",
+   "romaji": "shashin"
+  },
+  "en": {
+   "word": "photo",
+   "ipa": "/ˈfoʊtoʊ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "写真",
+     "しゃしん"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "撮る",
+     "とる"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "拍照片。"
+  },
+  "en_example": {
+   "text": "She took a nice photo of the sunset.",
+   "zh": "她拍了一張漂亮的日落照片。"
+  }
+ },
+ {
+  "zh": "音樂",
+  "pos": "名詞",
+  "ja": {
+   "word": "音楽",
+   "kana": "おんがく",
+   "romaji": "ongaku"
+  },
+  "en": {
+   "word": "music",
+   "ipa": "/ˈmjuːzɪk/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "音楽",
+     "おんがく"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "聞く",
+     "きく"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "聽音樂。"
+  },
+  "en_example": {
+   "text": "I listen to music every morning.",
+   "zh": "我每天早上聽音樂。"
+  }
+ },
+ {
+  "zh": "電影",
+  "pos": "名詞",
+  "ja": {
+   "word": "映画",
+   "kana": "えいが",
+   "romaji": "eiga"
+  },
+  "en": {
+   "word": "movie",
+   "ipa": "/ˈmuːvi/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "映画",
+     "えいが"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "見る",
+     "みる"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "看電影。"
+  },
+  "en_example": {
+   "text": "We watched a funny movie last night.",
+   "zh": "我們昨晚看了一部好笑的電影。"
+  }
+ },
+ {
+  "zh": "料理",
+  "pos": "名詞",
+  "ja": {
+   "word": "料理",
+   "kana": "りょうり",
+   "romaji": "ryouri"
+  },
+  "en": {
+   "word": "cooking",
+   "ipa": "/ˈkuːkɪŋ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "料理",
+     "りょうり"
+    ],
+    [
+     "が",
+     null
+    ],
+    [
+     "上手",
+     "じょうず"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我做料理很拿手。"
+  },
+  "en_example": {
+   "text": "Cooking is my favorite hobby.",
+   "zh": "做料理是我最喜歡的嗜好。"
+  }
+ },
+ {
+  "zh": "購物",
+  "pos": "名詞",
+  "ja": {
+   "word": "買い物",
+   "kana": "かいもの",
+   "romaji": "kaimono"
+  },
+  "en": {
+   "word": "shopping",
+   "ipa": "/ˈʃɑːpɪŋ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "買い物",
+     "かいもの"
+    ],
+    [
+     "に行く",
+     "にいく"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "去購物。"
+  },
+  "en_example": {
+   "text": "I went shopping for clothes yesterday.",
+   "zh": "我昨天去購物買衣服。"
+  }
+ },
+ {
+  "zh": "運動",
+  "pos": "名詞",
+  "ja": {
+   "word": "運動",
+   "kana": "うんどう",
+   "romaji": "undou"
+  },
+  "en": {
+   "word": "exercise",
+   "ipa": "/ˈeksərsaɪz/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "運動",
+     "うんどう"
+    ],
+    [
+     "する",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "做運動。"
+  },
+  "en_example": {
+   "text": "Regular exercise keeps you healthy.",
+   "zh": "定期運動讓你保持健康。"
+  }
+ },
+ {
+  "zh": "健康",
+  "pos": "名詞",
+  "ja": {
+   "word": "健康",
+   "kana": "けんこう",
+   "romaji": "kenkou"
+  },
+  "en": {
+   "word": "health",
+   "ipa": "/hɛlθ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "毎日",
+     "まいにち"
+    ],
+    [
+     "健康",
+     "けんこう"
+    ],
+    [
+     "に",
+     null
+    ],
+    [
+     "気をつけています",
+     "きをつけています"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我每天都注意健康。"
+  },
+  "en_example": {
+   "text": "I take care of my health every day.",
+   "zh": "我每天都注意健康。"
+  }
+ },
+ {
+  "zh": "睡眠",
+  "pos": "名詞",
+  "ja": {
+   "word": "睡眠",
+   "kana": "すいみん",
+   "romaji": "suimin"
+  },
+  "en": {
+   "word": "sleep",
+   "ipa": "/sliːp/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "十分な",
+     "じゅうぶんな"
+    ],
+    [
+     "睡眠",
+     "すいみん"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "とる",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我需要充足的睡眠。"
+  },
+  "en_example": {
+   "text": "I need enough sleep.",
+   "zh": "我需要充足的睡眠。"
+  }
+ },
+ {
+  "zh": "工作",
+  "pos": "名詞",
+  "ja": {
+   "word": "仕事",
+   "kana": "しごと",
+   "romaji": "shigoto"
+  },
+  "en": {
+   "word": "work",
+   "ipa": "/wɜːrk/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "仕事",
+     "しごと"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "九時",
+     "くじ"
+    ],
+    [
+     "から",
+     null
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "工作從九點開始。"
+  },
+  "en_example": {
+   "text": "Work starts at nine.",
+   "zh": "工作從九點開始。"
+  }
+ },
+ {
+  "zh": "學校",
+  "pos": "名詞",
+  "ja": {
+   "word": "学校",
+   "kana": "がっこう",
+   "romaji": "gakkou"
+  },
+  "en": {
+   "word": "school",
+   "ipa": "/skuːl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "学校",
+     "がっこう"
+    ],
+    [
+     "へ",
+     null
+    ],
+    [
+     "歩いて",
+     "あるいて"
+    ],
+    [
+     "行きます",
+     "いきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我步行去學校。"
+  },
+  "en_example": {
+   "text": "I walk to school.",
+   "zh": "我步行去學校。"
+  }
+ },
+ {
+  "zh": "朋友",
+  "pos": "名詞",
+  "ja": {
+   "word": "友達",
+   "kana": "ともだち",
+   "romaji": "tomodachi"
+  },
+  "en": {
+   "word": "friend",
+   "ipa": "/frɛnd/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "友達",
+     "ともだち"
+    ],
+    [
+     "と",
+     null
+    ],
+    [
+     "映画",
+     "えいが"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "見ました",
+     "みました"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "和朋友一起看了電影。"
+  },
+  "en_example": {
+   "text": "I watched a movie with a friend.",
+   "zh": "和朋友一起看了電影。"
+  }
+ },
+ {
+  "zh": "家人",
+  "pos": "名詞",
+  "ja": {
+   "word": "家族",
+   "kana": "かぞく",
+   "romaji": "kazoku"
+  },
+  "en": {
+   "word": "family",
+   "ipa": "/ˈfæməli/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "家族",
+     "かぞく"
+    ],
+    [
+     "で",
+     null
+    ],
+    [
+     "旅行",
+     "りょこう"
+    ],
+    [
+     "に",
+     null
+    ],
+    [
+     "行きました",
+     "いきました"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "和家人一起去旅行了。"
+  },
+  "en_example": {
+   "text": "I went on a trip with my family.",
+   "zh": "和家人一起去旅行了。"
+  }
+ },
+ {
+  "zh": "房間",
+  "pos": "名詞",
+  "ja": {
+   "word": "部屋",
+   "kana": "へや",
+   "romaji": "heya"
+  },
+  "en": {
+   "word": "room",
+   "ipa": "/ruːm/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "部屋",
+     "へや"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "掃除",
+     "そうじ"
+    ],
+    [
+     "しました",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "打掃了房間。"
+  },
+  "en_example": {
+   "text": "I cleaned the room.",
+   "zh": "打掃了房間。"
+  }
+ },
+ {
+  "zh": "車站",
+  "pos": "名詞",
+  "ja": {
+   "word": "駅",
+   "kana": "えき",
+   "romaji": "eki"
+  },
+  "en": {
+   "word": "station",
+   "ipa": "/ˈsteɪʃən/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "駅",
+     "えき"
+    ],
+    [
+     "で",
+     null
+    ],
+    [
+     "電車",
+     "でんしゃ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "待ちます",
+     "まちます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "在車站等電車。"
+  },
+  "en_example": {
+   "text": "I wait for the train at the station.",
+   "zh": "在車站等電車。"
+  }
+ },
+ {
+  "zh": "機場",
+  "pos": "名詞",
+  "ja": {
+   "word": "空港",
+   "kana": "くうこう",
+   "romaji": "kuukou"
+  },
+  "en": {
+   "word": "airport",
+   "ipa": "/ˈɛərpɔːrt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "空港",
+     "くうこう"
+    ],
+    [
+     "まで",
+     null
+    ],
+    [
+     "タクシー",
+     null
+    ],
+    [
+     "で",
+     null
+    ],
+    [
+     "行きます",
+     "いきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "坐計程車去機場。"
+  },
+  "en_example": {
+   "text": "I go to the airport by taxi.",
+   "zh": "坐計程車去機場。"
+  }
+ },
+ {
+  "zh": "餐廳",
+  "pos": "名詞",
+  "ja": {
+   "word": "レストラン",
+   "kana": "れすとらん",
+   "romaji": "resutoran"
+  },
+  "en": {
+   "word": "restaurant",
+   "ipa": "/ˈrɛstərənt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "レストラン",
+     null
+    ],
+    [
+     "で",
+     null
+    ],
+    [
+     "昼ごはん",
+     "ひるごはん"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "食べます",
+     "たべます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "在餐廳吃午飯。"
+  },
+  "en_example": {
+   "text": "I eat lunch at the restaurant.",
+   "zh": "在餐廳吃午飯。"
+  }
+ },
+ {
+  "zh": "醫院",
+  "pos": "名詞",
+  "ja": {
+   "word": "病院",
+   "kana": "びょういん",
+   "romaji": "byouin"
+  },
+  "en": {
+   "word": "hospital",
+   "ipa": "/ˈhɑːspɪtl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "病院",
+     "びょういん"
+    ],
+    [
+     "に",
+     null
+    ],
+    [
+     "行きます",
+     "いきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我去醫院。"
+  },
+  "en_example": {
+   "text": "I went to the hospital yesterday.",
+   "zh": "我昨天去了醫院。"
+  }
+ },
+ {
+  "zh": "藥",
+  "pos": "名詞",
+  "ja": {
+   "word": "薬",
+   "kana": "くすり",
+   "romaji": "kusuri"
+  },
+  "en": {
+   "word": "medicine",
+   "ipa": "/ˈmɛdɪsɪn/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "薬",
+     "くすり"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "飲みます",
+     "のみます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我吃藥。"
+  },
+  "en_example": {
+   "text": "Take this medicine three times a day.",
+   "zh": "一天吃三次這個藥。"
+  }
+ },
+ {
+  "zh": "雨傘",
+  "pos": "名詞",
+  "ja": {
+   "word": "傘",
+   "kana": "かさ",
+   "romaji": "kasa"
+  },
+  "en": {
+   "word": "umbrella",
+   "ipa": "/ʌmˈbrɛlə/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "傘",
+     "かさ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "持って",
+     "もって"
+    ],
+    [
+     "行きます",
+     "いきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我帶傘去。"
+  },
+  "en_example": {
+   "text": "Don't forget your umbrella.",
+   "zh": "別忘了帶你的雨傘。"
+  }
+ },
+ {
+  "zh": "眼鏡",
+  "pos": "名詞",
+  "ja": {
+   "word": "眼鏡",
+   "kana": "めがね",
+   "romaji": "megane"
+  },
+  "en": {
+   "word": "glasses",
+   "ipa": "/ˈɡlæsɪz/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "眼鏡",
+     "めがね"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "かけて",
+     null
+    ],
+    [
+     "います",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我戴著眼鏡。"
+  },
+  "en_example": {
+   "text": "He wears glasses.",
+   "zh": "他戴眼鏡。"
+  }
+ },
+ {
+  "zh": "手機",
+  "pos": "名詞",
+  "ja": {
+   "word": "携帯電話",
+   "kana": "けいたいでんわ",
+   "romaji": "keitaidenwa"
+  },
+  "en": {
+   "word": "cell phone",
+   "ipa": "/ˈsɛl foʊn/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "携帯電話",
+     "けいたいでんわ"
+    ],
+    [
+     "で",
+     null
+    ],
+    [
+     "電話",
+     "でんわ"
+    ],
+    [
+     "します",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我用手機打電話。"
+  },
+  "en_example": {
+   "text": "She called me on her cell phone.",
+   "zh": "她用手機打給我。"
+  }
+ },
+ {
+  "zh": "電腦",
+  "pos": "名詞",
+  "ja": {
+   "word": "パソコン",
+   "kana": "ぱそこん",
+   "romaji": "pasokon"
+  },
+  "en": {
+   "word": "computer",
+   "ipa": "/kəmˈpjuːtər/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "パソコン",
+     null
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "使います",
+     "つかいます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我使用電腦。"
+  },
+  "en_example": {
+   "text": "I bought a new computer.",
+   "zh": "我買了一台新電腦。"
+  }
+ },
+ {
+  "zh": "錢包",
+  "pos": "名詞",
+  "ja": {
+   "word": "財布",
+   "kana": "さいふ",
+   "romaji": "saifu"
+  },
+  "en": {
+   "word": "wallet",
+   "ipa": "/ˈwɑːlɪt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "財布",
+     "さいふ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "忘れました",
+     "わすれました"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我忘了帶錢包。"
+  },
+  "en_example": {
+   "text": "He lost his wallet.",
+   "zh": "他弄丟了錢包。"
+  }
+ },
+ {
+  "zh": "鑰匙",
+  "pos": "名詞",
+  "ja": {
+   "word": "鍵",
+   "kana": "かぎ",
+   "romaji": "kagi"
+  },
+  "en": {
+   "word": "key",
+   "ipa": "/kiː/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "鍵",
+     "かぎ"
+    ],
+    [
+     "で",
+     null
+    ],
+    [
+     "ドアを",
+     null
+    ],
+    [
+     "開けます",
+     "あけます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我用鑰匙開門。"
+  },
+  "en_example": {
+   "text": "Where is the key?",
+   "zh": "鑰匙在哪裡？"
+  }
+ },
+ {
+  "zh": "地圖",
+  "pos": "名詞",
+  "ja": {
+   "word": "地図",
+   "kana": "ちず",
+   "romaji": "chizu"
+  },
+  "en": {
+   "word": "map",
+   "ipa": "/mæp/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "地図",
+     "ちず"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "見ます",
+     "みます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我看地圖。"
+  },
+  "en_example": {
+   "text": "Look at the map.",
+   "zh": "看地圖。"
+  }
+ },
+ {
+  "zh": "禮物",
+  "pos": "名詞",
+  "ja": {
+   "word": "プレゼント",
+   "kana": "ぷれぜんと",
+   "romaji": "purezento"
+  },
+  "en": {
+   "word": "gift",
+   "ipa": "/ɡɪft/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "プレゼント",
+     null
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "あげます",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我送禮物。"
+  },
+  "en_example": {
+   "text": "She gave me a gift.",
+   "zh": "她送給我一份禮物。"
+  }
+ },
+ {
+  "zh": "生日",
+  "pos": "名詞",
+  "ja": {
+   "word": "誕生日",
+   "kana": "たんじょうび",
+   "romaji": "tanjoubi"
+  },
+  "en": {
+   "word": "birthday",
+   "ipa": "/ˈbɜːrθdeɪ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "今日",
+     "きょう"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "私の",
+     "わたしの"
+    ],
+    [
+     "誕生日",
+     "たんじょうび"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "今天是我的生日。"
+  },
+  "en_example": {
+   "text": "Today is my birthday.",
+   "zh": "今天是我的生日。"
+  }
+ },
+ {
+  "zh": "假期",
+  "pos": "名詞",
+  "ja": {
+   "word": "休み",
+   "kana": "やすみ",
+   "romaji": "yasumi"
+  },
+  "en": {
+   "word": "holiday",
+   "ipa": "/ˈhɑːləˌdeɪ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "来週",
+     "らいしゅう"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "休み",
+     "やすみ"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "下週放假。"
+  },
+  "en_example": {
+   "text": "I have a holiday next week.",
+   "zh": "我下週放假。"
+  }
+ },
+ {
+  "zh": "早餐",
+  "pos": "名詞",
+  "ja": {
+   "word": "朝ごはん",
+   "kana": "あさごはん",
+   "romaji": "asagohan"
+  },
+  "en": {
+   "word": "breakfast",
+   "ipa": "/ˈbrɛkfəst/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "朝ごはん",
+     "あさごはん"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "食べます",
+     "たべます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我吃早餐。"
+  },
+  "en_example": {
+   "text": "I eat breakfast.",
+   "zh": "我吃早餐。"
+  }
+ },
+ {
+  "zh": "晚餐",
+  "pos": "名詞",
+  "ja": {
+   "word": "晩ごはん",
+   "kana": "ばんごはん",
+   "romaji": "bangohan"
+  },
+  "en": {
+   "word": "dinner",
+   "ipa": "/ˈdɪnər/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "晩ごはん",
+     "ばんごはん"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "美味しい",
+     "おいしい"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "晚餐很好吃。"
+  },
+  "en_example": {
+   "text": "Dinner is delicious.",
+   "zh": "晚餐很好吃。"
+  }
+ },
+ {
+  "zh": "咖啡",
+  "pos": "名詞",
+  "ja": {
+   "word": "コーヒー",
+   "kana": "こーひー",
+   "romaji": "koohii"
+  },
+  "en": {
+   "word": "coffee",
+   "ipa": "/ˈkɔːfi/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "コーヒー",
+     null
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "飲みます",
+     "のみます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我喝咖啡。"
+  },
+  "en_example": {
+   "text": "I drink coffee.",
+   "zh": "我喝咖啡。"
+  }
+ },
+ {
+  "zh": "茶",
+  "pos": "名詞",
+  "ja": {
+   "word": "お茶",
+   "kana": "おちゃ",
+   "romaji": "ocha"
+  },
+  "en": {
+   "word": "tea",
+   "ipa": "/tiː/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "お茶",
+     "おちゃ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "お願いします",
+     "おねがいします"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "請給我茶。"
+  },
+  "en_example": {
+   "text": "I'd like some tea.",
+   "zh": "我想要一些茶。"
+  }
+ },
+ {
+  "zh": "水果",
+  "pos": "名詞",
+  "ja": {
+   "word": "果物",
+   "kana": "くだもの",
+   "romaji": "kudamono"
+  },
+  "en": {
+   "word": "fruit",
+   "ipa": "/fruːt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "果物",
+     "くだもの"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "買いました",
+     "かいました"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我買了水果。"
+  },
+  "en_example": {
+   "text": "I bought fruit.",
+   "zh": "我買了水果。"
+  }
+ },
+ {
+  "zh": "蔬菜",
+  "pos": "名詞",
+  "ja": {
+   "word": "野菜",
+   "kana": "やさい",
+   "romaji": "yasai"
+  },
+  "en": {
+   "word": "vegetable",
+   "ipa": "/ˈvɛdʒtəbəl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "野菜",
+     "やさい"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "食べます",
+     "たべます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我吃蔬菜。"
+  },
+  "en_example": {
+   "text": "I eat vegetables.",
+   "zh": "我吃蔬菜。"
+  }
+ },
+ {
+  "zh": "衣服",
+  "pos": "名詞",
+  "ja": {
+   "word": "服",
+   "kana": "ふく",
+   "romaji": "fuku"
+  },
+  "en": {
+   "word": "clothes",
+   "ipa": "/kloʊðz/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "新しい",
+     "あたらしい"
+    ],
+    [
+     "服",
+     "ふく"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "買いました",
+     "かいました"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我買了新衣服。"
+  },
+  "en_example": {
+   "text": "I bought new clothes.",
+   "zh": "我買了新衣服。"
+  }
+ },
+ {
+  "zh": "鞋子",
+  "pos": "名詞",
+  "ja": {
+   "word": "靴",
+   "kana": "くつ",
+   "romaji": "kutsu"
+  },
+  "en": {
+   "word": "shoes",
+   "ipa": "/ʃuːz/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "靴",
+     "くつ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "履きます",
+     "はきます"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我穿鞋子。"
+  },
+  "en_example": {
+   "text": "I put on shoes.",
+   "zh": "我穿鞋子。"
+  }
+ },
+ {
+  "zh": "忙碌",
+  "pos": "形容詞",
+  "ja": {
+   "word": "忙しい",
+   "kana": "いそがしい",
+   "romaji": "isogashii"
+  },
+  "en": {
+   "word": "busy",
+   "ipa": "/ˈbɪzi/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "今日",
+     "きょう"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "忙しい",
+     "いそがしい"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "今天很忙。"
+  },
+  "en_example": {
+   "text": "She is busy today.",
+   "zh": "她今天很忙。"
+  }
+ },
+ {
+  "zh": "方便",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "便利",
+   "kana": "べんり",
+   "romaji": "benri"
+  },
+  "en": {
+   "word": "convenient",
+   "ipa": "/kənˈviːniənt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "この",
+     null
+    ],
+    [
+     "店",
+     "みせ"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "便利",
+     "べんり"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "這家店很方便。"
+  },
+  "en_example": {
+   "text": "This store is convenient.",
+   "zh": "這家店很方便。"
+  }
+ },
+ {
+  "zh": "安全",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "安全",
+   "kana": "あんぜん",
+   "romaji": "anzen"
+  },
+  "en": {
+   "word": "safe",
+   "ipa": "/seɪf/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "ここ",
+     null
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "安全",
+     "あんぜん"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "這裡很安全。"
+  },
+  "en_example": {
+   "text": "This place is safe.",
+   "zh": "這裡很安全。"
+  }
+ },
+ {
+  "zh": "簡單",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "簡単",
+   "kana": "かんたん",
+   "romaji": "kantan"
+  },
+  "en": {
+   "word": "simple",
+   "ipa": "/ˈsɪmpl/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "この",
+     null
+    ],
+    [
+     "問題",
+     "もんだい"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "簡単",
+     "かんたん"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "這個問題很簡單。"
+  },
+  "en_example": {
+   "text": "This problem is simple.",
+   "zh": "這個問題很簡單。"
+  }
+ },
+ {
+  "zh": "困難",
+  "pos": "形容詞",
+  "ja": {
+   "word": "難しい",
+   "kana": "むずかしい",
+   "romaji": "muzukashii"
+  },
+  "en": {
+   "word": "difficult",
+   "ipa": "/ˈdɪfɪkəlt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "この",
+     null
+    ],
+    [
+     "本",
+     "ほん"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "難しい",
+     "むずかしい"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "這本書很困難。"
+  },
+  "en_example": {
+   "text": "This book is difficult.",
+   "zh": "這本書很困難。"
+  }
+ },
+ {
+  "zh": "有名",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "有名",
+   "kana": "ゆうめい",
+   "romaji": "yuumei"
+  },
+  "en": {
+   "word": "famous",
+   "ipa": "/ˈfeɪməs/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "彼",
+     "かれ"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "有名",
+     "ゆうめい"
+    ],
+    [
+     "な",
+     null
+    ],
+    [
+     "歌手",
+     "かしゅ"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "他是著名歌手。"
+  },
+  "en_example": {
+   "text": "He is a famous singer.",
+   "zh": "他是著名歌手。"
+  }
+ },
+ {
+  "zh": "安靜",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "静か",
+   "kana": "しずか",
+   "romaji": "shizuka"
+  },
+  "en": {
+   "word": "quiet",
+   "ipa": "/ˈkwaɪət/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "部屋",
+     "へや"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "静か",
+     "しずか"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "房間很安靜。"
+  },
+  "en_example": {
+   "text": "The room is quiet.",
+   "zh": "房間很安靜。"
+  }
+ },
+ {
+  "zh": "熱鬧",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "賑やか",
+   "kana": "にぎやか",
+   "romaji": "nigiyaka"
+  },
+  "en": {
+   "word": "lively",
+   "ipa": "/ˈlaɪvli/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "祭り",
+     "まつり"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "賑やか",
+     "にぎやか"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "祭典很熱鬧。"
+  },
+  "en_example": {
+   "text": "The festival is lively.",
+   "zh": "祭典很熱鬧。"
+  }
+ },
+ {
+  "zh": "新鮮",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "新鮮",
+   "kana": "しんせん",
+   "romaji": "shinsen"
+  },
+  "en": {
+   "word": "fresh",
+   "ipa": "/frɛʃ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "この",
+     null
+    ],
+    [
+     "魚",
+     "さかな"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "新鮮",
+     "しんせん"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "這條魚很新鮮。"
+  },
+  "en_example": {
+   "text": "This fish is fresh.",
+   "zh": "這條魚很新鮮。"
+  }
+ },
+ {
+  "zh": "重要",
+  "pos": "形容動詞",
+  "ja": {
+   "word": "重要",
+   "kana": "じゅうよう",
+   "romaji": "juuyou"
+  },
+  "en": {
+   "word": "important",
+   "ipa": "/ɪmˈpɔːrtənt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "これ",
+     null
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "重要",
+     "じゅうよう"
+    ],
+    [
+     "な",
+     null
+    ],
+    [
+     "問題",
+     "もんだい"
+    ],
+    [
+     "です",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "這是個重要問題。"
+  },
+  "en_example": {
+   "text": "This is an important issue.",
+   "zh": "這是個重要問題。"
+  }
+ },
+ {
+  "zh": "決定",
+  "pos": "動詞",
+  "ja": {
+   "word": "決める",
+   "kana": "きめる",
+   "romaji": "kimeru"
+  },
+  "en": {
+   "word": "decide",
+   "ipa": "/dɪˈsaɪd/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "明日",
+     "あした"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "何をするか",
+     "なにをするか"
+    ],
+    [
+     "決める",
+     "きめる"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "決定明天要做什麼。"
+  },
+  "en_example": {
+   "text": "I need to decide my plan for the summer.",
+   "zh": "我需要決定我的暑期計畫。"
+  }
+ },
+ {
+  "zh": "開始",
+  "pos": "動詞",
+  "ja": {
+   "word": "始める",
+   "kana": "はじめる",
+   "romaji": "hajimeru"
+  },
+  "en": {
+   "word": "start",
+   "ipa": "/stɑːrt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "今日",
+     "きょう"
+    ],
+    [
+     "から",
+     null
+    ],
+    [
+     "新しい",
+     "あたらしい"
+    ],
+    [
+     "仕事",
+     "しごと"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "始めて",
+     "はじめて"
+    ],
+    [
+     "いる。",
+     null
+    ]
+   ],
+   "zh": "從今天開始新工作。"
+  },
+  "en_example": {
+   "text": "The meeting will start at nine o'clock.",
+   "zh": "會議將九點開始。"
+  }
+ },
+ {
+  "zh": "結束",
+  "pos": "動詞",
+  "ja": {
+   "word": "終わる",
+   "kana": "おわる",
+   "romaji": "owaru"
+  },
+  "en": {
+   "word": "end",
+   "ipa": "/ɛnd/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "授業",
+     "じゅぎょう"
+    ],
+    [
+     "は",
+     null
+    ],
+    [
+     "五時",
+     "ごじ"
+    ],
+    [
+     "に",
+     null
+    ],
+    [
+     "終わる",
+     "おわる"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "課程在五點結束。"
+  },
+  "en_example": {
+   "text": "Please end the conversation politely.",
+   "zh": "請禮貌地結束對話。"
+  }
+ },
+ {
+  "zh": "記得",
+  "pos": "動詞",
+  "ja": {
+   "word": "覚える",
+   "kana": "おぼえる",
+   "romaji": "oboeru"
+  },
+  "en": {
+   "word": "remember",
+   "ipa": "/rɪˈmɛmbər/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "名前",
+     "なまえ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "覚えて",
+     "おぼえて"
+    ],
+    [
+     "ください",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "請記住名字。"
+  },
+  "en_example": {
+   "text": "I can't remember his name.",
+   "zh": "我想不起他的名字。"
+  }
+ },
+ {
+  "zh": "忘記",
+  "pos": "動詞",
+  "ja": {
+   "word": "忘れる",
+   "kana": "わすれる",
+   "romaji": "wasureru"
+  },
+  "en": {
+   "word": "forget",
+   "ipa": "/fərˈɡɛt/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "鍵",
+     "かぎ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "家に忘れて",
+     "いえにわすれて"
+    ],
+    [
+     "きた",
+     null
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "把鑰匙忘在家裡了。"
+  },
+  "en_example": {
+   "text": "Don't forget to buy milk.",
+   "zh": "別忘記買牛奶。"
+  }
+ },
+ {
+  "zh": "學習",
+  "pos": "動詞",
+  "ja": {
+   "word": "学ぶ",
+   "kana": "まなぶ",
+   "romaji": "manabu"
+  },
+  "en": {
+   "word": "learn",
+   "ipa": "/lɜːrn/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "毎日",
+     "まいにち"
+    ],
+    [
+     "日本語",
+     "にほんご"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "学んでいる",
+     "まなんでいる"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "每天都在學習日語。"
+  },
+  "en_example": {
+   "text": "We learn new things every day.",
+   "zh": "我們每天學習新事物。"
+  }
+ },
+ {
+  "zh": "幫助",
+  "pos": "動詞",
+  "ja": {
+   "word": "助ける",
+   "kana": "たすける",
+   "romaji": "tasukeru"
+  },
+  "en": {
+   "word": "help",
+   "ipa": "/hɛlp/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "友達",
+     "ともだち"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "助けました",
+     "たすけました"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "我幫助了朋友。"
+  },
+  "en_example": {
+   "text": "Can you help me carry this box?",
+   "zh": "你能幫我搬這個箱子嗎？"
+  }
+ },
+ {
+  "zh": "選擇",
+  "pos": "動詞",
+  "ja": {
+   "word": "選ぶ",
+   "kana": "えらぶ",
+   "romaji": "erabu"
+  },
+  "en": {
+   "word": "choose",
+   "ipa": "/tʃuːz/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "好きな",
+     "すきな"
+    ],
+    [
+     "色",
+     "いろ"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "選んで",
+     "えらんで"
+    ],
+    [
+     "ください。",
+     null
+    ]
+   ],
+   "zh": "請選擇喜歡的顏色。"
+  },
+  "en_example": {
+   "text": "You can choose any color.",
+   "zh": "你可以選擇任何顏色。"
+  }
+ },
+ {
+  "zh": "改變",
+  "pos": "動詞",
+  "ja": {
+   "word": "変える",
+   "kana": "かえる",
+   "romaji": "kaeru"
+  },
+  "en": {
+   "word": "change",
+   "ipa": "/tʃeɪndʒ/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "髪型",
+     "かみがた"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "変えたいです",
+     "かえたいです"
+    ],
+    [
+     "。",
+     null
+    ]
+   ],
+   "zh": "想要改變髮型。"
+  },
+  "en_example": {
+   "text": "I want to change my hairstyle.",
+   "zh": "我想改變我的髮型。"
+  }
+ },
+ {
+  "zh": "繼續",
+  "pos": "動詞",
+  "ja": {
+   "word": "続ける",
+   "kana": "つづける",
+   "romaji": "tsuzukeru"
+  },
+  "en": {
+   "word": "continue",
+   "ipa": "/kənˈtɪnjuː/"
+  },
+  "ja_example": {
+   "segments": [
+    [
+     "勉強",
+     "べんきょう"
+    ],
+    [
+     "を",
+     null
+    ],
+    [
+     "続けて",
+     "つづけて"
+    ],
+    [
+     "ください。",
+     null
+    ]
+   ],
+   "zh": "請繼續學習。"
+  },
+  "en_example": {
+   "text": "Please continue working on your homework.",
+   "zh": "請繼續做功課。"
+  }
+ }
+]
